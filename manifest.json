@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Letterboxd Real Rating",
+  "version": "1.0",
+  "description": "Displays the unrounded Weighted Average and calculated Real Average on Letterboxd film pages.",
+  "content_scripts": [
+    {
+      "matches": [
+        "*://letterboxd.com/*",
+        "*://www.letterboxd.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
